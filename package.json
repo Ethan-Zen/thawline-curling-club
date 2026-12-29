@@ -1,0 +1,7 @@
+{
+  "name": "thawline-curling-club",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Thawline Curling Club: an original top-down curling game played with mouse and keyboard."
+}
